@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>DIP4NI CHESS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">♟ DIP4NI <span>CHESS</span></div>
+    <div class="subtitle">PLAY SMART. THINK AHEAD.</div>
+  </header>
+
+  <main class="container">
+
+    <section id="setup" class="panel">
+      <h2>NEW GAME</h2>
+
+      <label>Choose your pieces</label>
+      <div class="choice">
+        <button class="pick active" data-color="w">♔ White</button>
+        <button class="pick" data-color="b">♚ Black</button>
+      </div>
+
+      <label>Choose AI difficulty</label>
+      <select id="level">
+        <option value="2">Beginner</option>
+        <option value="4">Easy</option>
+        <option value="7" selected>Medium</option>
+        <option value="10">Hard</option>
+        <option value="13">Expert</option>
+        <option value="16">Master</option>
+      </select>
+
+      <button id="startGame" class="primary">START GAME</button>
+    </section>
+
+    <section id="game" class="game hidden">
+
+      <div class="game-info">
+        <div>
+          <small>OPPONENT</small>
+          <strong>♟ DIP4NI AI</strong>
+        </div>
+        <div id="status">Your turn</div>
+      </div>
+
+      <div id="board" class="board"></div>
+
+      <div class="controls">
+        <button id="undo">↶ Undo</button>
+        <button id="restart">⟳ Restart</button>
+        <button id="newGame">New Game</button>
+      </div>
+
+      <div class="history">
+        <h3>MOVE HISTORY</h3>
+        <div id="moves">No moves yet</div>
+      </div>
+
+      <button id="backSetup" class="secondary">Back to menu</button>
+    </section>
+
+  </main>
+
+  <footer>
+    DIP4NI CHESS © 2026
+  </footer>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
